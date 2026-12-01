@@ -1,0 +1,19 @@
+# Python & FastAPI
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+backend/uploads/preview_*
+backend/uploads/issue_*
+backend/uploads/annotated/
+backend/uploads/proofs/proof_CIVIC-*
+
+# Node & React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & IDE
+.env
+.env.local
+.DS_Store
+Thumbs.db
